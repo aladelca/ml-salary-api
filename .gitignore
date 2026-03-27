@@ -3,3 +3,9 @@
 .dolt/
 *.db
 .beads-credential-key
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage

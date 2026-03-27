@@ -1,0 +1,10 @@
+catboost==1.2.10
+fastapi==0.116.1
+httpx==0.28.1
+mypy==1.17.1
+optuna==4.8.0
+pandas==3.0.1
+pydantic==2.11.7
+pytest==8.4.1
+ruff==0.12.10
+uvicorn==0.35.0
