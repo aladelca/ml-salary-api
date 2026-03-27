@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "cuarto_laboratorio_extra",
+  "project_id": "0f900823-347a-49df-8862-f299c1ff05ec"
+}
